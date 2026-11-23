@@ -35,7 +35,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ## Architecture
 
-A self-contained Node.js project (38 files): top-level directories include `data/`, `static/`, `tests/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+A self-contained Node.js project (25 files): top-level directories include `data/`, `static/`, `tests/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Quick start
 
